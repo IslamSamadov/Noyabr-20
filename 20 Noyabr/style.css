@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+.header-container{
+    background-color: #212529;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+.header-logo{
+    color: white;
+    font-size: 1.25rem;
+}
+.header-nav-list{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+.header-list-item{
+    color: #9b9d9e;
+}
+.hero{
+    background-color: #212529;
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    padding: 100px 310px;
+}
+.hero-info{
+    padding-top: 50px;
+}
+.hero-title{
+    font-size: 3rem;
+    color: white;
+    padding-bottom: 10px;
+}
+.hero-text{
+    color: #9b9d9e;
+    font-size: 1.25rem;
+    padding-bottom: 30px;
+}
+.hero-img{
+    border-radius: 0.5rem;
+}
+.hero-btn-right , .hero-btn-left{
+    padding: 0.8rem 1.5rem;
+    font-size: 1.25rem;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+}
+.hero-btn-right{
+    background-color: #0d6dfc;
+    margin-right: 1rem;
+}
+.hero-btn-left{
+    background-color: transparent;
+    border: 1px solid white;
+}
+.info{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 60px;
+    padding: 100px 100px 100px 300px;
+}
+.info-title{
+    flex-grow: 1;
+    flex-basis: 25%;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.info-cards{
+    flex-grow: 2;
+    display: flex;
+    flex-wrap: wrap;
+    flex-basis: 65%;
+    gap: 30px;
+}
+.info-card{
+    flex-basis: 45%;
+}
+.info-card-title{
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.info-card-text{
+    font-size: 1rem;
+}
+.info-card-img{
+    width: 66px;
+    border-radius: 0.5rem;
+    margin-bottom: 15px;
+}
+.comment{
+    font-style: italic;
+    background-color: #f7f9fa;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.comment-text{
+    font-size: 1.5rem;
+    width: 700px;
+    text-align: center;
+}
+.comment-bottom{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.comment-bottom-img{
+    border-radius: 50%;
+}
+.comment-bottom-text{
+    font-style: normal;
+    font-weight: bold;
+}
+.slash{
+    color: #326ffc;
+}
+.blog{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.blog-title{
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.blog-text{
+    text-align: center;
+    color: #6c757d;
+    font-size: 1.25rem;
+    margin-bottom: 40px;
+}
